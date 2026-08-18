@@ -1,0 +1,21 @@
+{
+  "version": 0,
+  "meta": { "name": "Teams Guest Join" },
+  "images": {},
+  "translations": {},
+  "teamsGuestJoin": {
+    "pexipDomain": "pex.ms",
+    "customerId": "e1a34167-49e0-4414-9563-0c0ee196f2a3",
+    "protocol": "auto"
+  },
+  "plugins": [
+    {
+      "id": "teams-guest-join",
+      "src": "./plugins/teams-guest-join/index.html",
+      "sandboxValues": [
+        "allow-scripts",
+        "allow-same-origin"
+      ]
+    }
+  ]
+}
